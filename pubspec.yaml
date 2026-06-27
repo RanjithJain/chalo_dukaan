@@ -1,0 +1,70 @@
+name: chalo_dukaan
+description: Voice-based billing application for shopkeepers
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # Voice Features
+  speech_to_text: ^6.6.0
+  flutter_tts: ^3.8.5
+  
+  # PDF & Sharing
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  share_plus: ^7.2.1
+  
+  # Contacts
+  flutter_contacts: ^1.1.7+1
+  
+  # UI & Utils
+  cupertino_icons: ^1.0.2
+  permission_handler: ^11.1.0
+  intl: ^0.18.1
+  path_provider: ^2.1.1
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Code Generation
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.7
+  custom_lint: ^0.5.7
+  riverpod_lint: ^2.3.7
+  
+  # Testing
+  mockito: ^5.4.4
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/audio/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
